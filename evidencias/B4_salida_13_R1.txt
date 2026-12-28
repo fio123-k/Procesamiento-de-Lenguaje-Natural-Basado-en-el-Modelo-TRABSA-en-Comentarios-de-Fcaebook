@@ -1,0 +1,49 @@
+======================================================================
+Iniciando entrenamiento: Config A (TRABSA sin léxico) (columna="text", lex_tokens=False)
+======================================================================
+config.json:   0%|          | 0.00/677 [00:00<?, ?B/s]tokenizer_config.json:   0%|          | 0.00/323 [00:00<?, ?B/s]tokenizer.json:   0%|          | 0.00/858k [00:00<?, ?B/s]special_tokens_map.json:   0%|          | 0.00/150 [00:00<?, ?B/s]model.safetensors: reconstructing file:   0%|          |  0.00B /  435MB            model.safetensors: downloading bytes:           |  0.00B            Loading weights:   0%|          | 0/197 [00:00<?, ?it/s][transformers] RobertaModel LOAD REPORT from: pysentimiento/robertuito-base-uncased
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+pooler.dense.weight       | MISSING    | 
+pooler.dense.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Época 1/4 | Train Loss: 0.8790 | Val Loss: 0.7098 | Val Acc: 0.7235 | Val F1-Macro: 0.6962
+Época 2/4 | Train Loss: 0.6034 | Val Loss: 0.7142 | Val Acc: 0.7295 | Val F1-Macro: 0.7027
+Época 3/4 | Train Loss: 0.4471 | Val Loss: 0.7955 | Val Acc: 0.7170 | Val F1-Macro: 0.6928
+Época 4/4 | Train Loss: 0.3417 | Val Loss: 0.8817 | Val Acc: 0.7308 | Val F1-Macro: 0.7020
+
+[Config A (TRABSA sin léxico)] Tiempo entrenamiento: 313.41s | Tiempo inferencia test: 3.81s
+[Config A (TRABSA sin léxico)] Test Acc: 0.7499 | Test F1-Macro: 0.7253
+======================================================================
+Iniciando entrenamiento: Config B (TRABSA + léxico peruano) (columna="text_lex", lex_tokens=True)
+======================================================================
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s][transformers] RobertaModel LOAD REPORT from: pysentimiento/robertuito-base-uncased
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+pooler.dense.weight       | MISSING    | 
+pooler.dense.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[transformers] The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+Época 1/4 | Train Loss: 0.8997 | Val Loss: 0.7185 | Val Acc: 0.7119 | Val F1-Macro: 0.6941
+Época 2/4 | Train Loss: 0.6055 | Val Loss: 0.7110 | Val Acc: 0.7073 | Val F1-Macro: 0.6931
+Época 3/4 | Train Loss: 0.4412 | Val Loss: 0.8097 | Val Acc: 0.7230 | Val F1-Macro: 0.6928
+Época 4/4 | Train Loss: 0.3284 | Val Loss: 0.8821 | Val Acc: 0.7198 | Val F1-Macro: 0.6882
+
+[Config B (TRABSA + léxico peruano)] Tiempo entrenamiento: 288.84s | Tiempo inferencia test: 4.06s
+[Config B (TRABSA + léxico peruano)] Test Acc: 0.7120 | Test F1-Macro: 0.6955

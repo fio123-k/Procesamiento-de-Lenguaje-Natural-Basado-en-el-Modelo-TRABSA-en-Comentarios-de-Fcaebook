@@ -1,0 +1,1 @@
+# Python 3.12 sin paquetes externos. Sistema: poppler-utils, inkscape, fonts-dejavu-core, coreutils.

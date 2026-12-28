@@ -1,0 +1,5 @@
+﻿OE,Objetivo,Hallazgo,Evidencia en piloto.pdf y archivos,Afirmación defendible
+1,Construir y etiquetar una base de comentarios peruanos,"14 443 de 14 589 disponibles, etiquetas heredadas",§4.1 y B6_fig2.png,Se probó la preparación. Falta recolectar y etiquetar el corpus de noticias.
+2,Desarrollar un léxico peruano por polaridad,"211 palabras y 31 frases, 129 negativas, 64 positivas y 49 neutrales",Tabla 6 y §4.2,Se obtuvo una primera versión con ambigüedades y sin validación independiente.
+3,Entrenar TRABSA con léxico para el español peruano,"F1 macro de validación de 0,7027 en A y 0,6959 en B","Tabla 5 y figura 3, líneas 528–533",Se pudo entrenar la variante marcada y se observaron signos de sobreajuste.
+4,"Comparar exactitud, precisión, recall y F1 con la base","A frente a B en orden de métricas macro salvo exactitud, 0,7508/0,7420, 0,7301/0,7163, 0,7294/0,7175 y 0,7258/0,7147","Tablas 7–12, B5_resultados.csv y B6_fig1.png",No se obtuvo evidencia de mejora en exactitud. Las otras diferencias son descriptivas.

@@ -1,0 +1,9 @@
+# Regla de análisis documental
+
+Se trabaja retrospectivamente con el PDF. No existe prerregistro acreditado. Se incluyen las cuatro celdas de la tabla 10 sin descartar discordancias. Para cada subgrupo, los aciertos de A y B se recuperan redondeando n por la exactitud de la tabla 12 al entero más cercano. El ancho de redondeo multiplicado por n es menor que uno. Restando los aciertos exclusivos se obtiene la intersección. El script comprueba las dos vías y la suma entre estratos. En el CSV cada línea es una frecuencia, nunca una persona.
+
+Sean b los aciertos exclusivos de A, c los de B y n el total. Se usa d=(c−b)/n. Cada comentario aporta +1, −1 o 0. Por eso el error estándar estimado es raíz de [((b+c)/n−d²)/n]. El intervalo normal pareado es 100·(d ± 1,96·EE). El efecto principal se expresa en puntos porcentuales y la razón de discordancias es c/b. McNemar usa max(0, |b−c|−1)²/(b+c) y una distribución chi cuadrado de un grado de libertad. Se evalúa a 0,05 bilateral.
+
+Se comprueban total, no negatividad, compatibilidad de márgenes y al menos 25 discordancias por comparación. El emparejamiento procede de la tabla 10. No se puede auditar identidad de filas ni independencia entre comentarios. Los intervalos están condicionados a esos supuestos y a los dos modelos entrenados.
+
+**Sensibilidad exploratoria.** Para evaluar exposición al marcado, se restringió el análisis a comentarios con coincidencias. Se excluyen los demás porque su entrada carece de marcas directas, aunque los pesos entrenados sí pueden cambiar. El efecto pasó de −0,88 a −1,84 puntos. El estrato complementario dio −0,46. Ningún intervalo excluyó cero. El filtro cambia la población y no prueba interacción. No se ha repetido la depuración textual. Para ello se requieren las filas, la partición y las predicciones, por ejemplo para comparar umbrales de tres y cinco palabras manteniendo fijos los modelos.

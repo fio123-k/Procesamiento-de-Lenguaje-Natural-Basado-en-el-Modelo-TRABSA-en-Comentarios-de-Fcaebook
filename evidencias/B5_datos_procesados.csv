@@ -1,0 +1,16 @@
+﻿universo,grupo,categoria,frecuencia,origen,alerta
+prueba,Total,ambos,1529,T10,0
+prueba,Total,solo_A,98,T10,0
+prueba,Total,solo_B,79,T10,0
+prueba,Total,ninguno,461,T10,0
+prueba,Con léxico,ambos,508,T12 y líneas 620–622,0
+prueba,Con léxico,solo_A,29,T12 y líneas 620–622,0
+prueba,Con léxico,solo_B,17,T12 y líneas 620–622,0
+prueba,Con léxico,ninguno,98,T12 y líneas 620–622,0
+prueba,Sin léxico,ambos,1021,T12 y líneas 620–622,0
+prueba,Sin léxico,solo_A,69,T12 y líneas 620–622,0
+prueba,Sin léxico,solo_B,62,T12 y líneas 620–622,0
+prueba,Sin léxico,ninguno,363,T12 y líneas 620–622,0
+corpus,Total,Negativa,6593,§4.1,0
+corpus,Total,Neutral,3156,§4.1,0
+corpus,Total,Positiva,4694,§4.1,0

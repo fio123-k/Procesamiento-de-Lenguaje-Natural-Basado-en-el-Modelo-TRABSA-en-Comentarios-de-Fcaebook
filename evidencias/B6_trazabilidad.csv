@@ -1,0 +1,3 @@
+﻿figura,script,insumo,procesado,extraccion,fuente_documental,microdatos
+B6_fig1.png,B6_generar_figuras.py,B5_resultados.csv,"B5_datos_procesados.csv, prueba",B5_preparar_analizar.py,"datos/crudos/piloto.pdf T10 y T12, líneas 620–622",Pendientes
+B6_fig2.png,B6_generar_figuras.py,B5_datos_procesados.csv,"B5_datos_procesados.csv, corpus",B5_preparar_analizar.py,"datos/crudos/piloto.pdf §4.1, líneas 497–499",Pendientes

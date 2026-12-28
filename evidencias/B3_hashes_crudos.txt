@@ -1,0 +1,2 @@
+c68e8b71ffd07d40bd1799492e2311acd4a5272be0a2b1cfeda2b9808ff4b576  datos/crudos/TRABSA.ipynb
+5fa57e3e2f9de123b520401a65401056a7457c873cdd4fa111c5d7dcfe21732b  datos/crudos/piloto.pdf

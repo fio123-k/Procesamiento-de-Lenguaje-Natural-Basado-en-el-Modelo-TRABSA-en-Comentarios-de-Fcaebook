@@ -1,0 +1,15 @@
+﻿control,estado
+Suma de clases del corpus,OK
+Total de pares igual a prueba,OK
+Discordancias aditivas,OK
+Con léxico redondeo compatible,OK
+Sin léxico redondeo compatible,OK
+Partición de la prueba,OK
+Total celdas no negativas y total,OK
+Total discordancias >=25,OK
+Con léxico celdas no negativas y total,OK
+Con léxico discordancias >=25,OK
+Sin léxico celdas no negativas y total,OK
+Sin léxico discordancias >=25,OK
+Exclusiones de celdas,0
+Duplicados y longitud por texto,Sin microdatos

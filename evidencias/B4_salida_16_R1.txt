@@ -1,0 +1,33 @@
+--- REPORTE POR CLASE: CONFIGURACIÓN A (TRABSA SIN LÉXICO) ---
+              precision    recall  f1-score   support
+
+    Negativo     0.8452    0.8273    0.8361       990
+     Neutral     0.5116    0.6533    0.5738       473
+    Positivo     0.8367    0.7060    0.7658       704
+
+    accuracy                         0.7499      2167
+   macro avg     0.7312    0.7288    0.7253      2167
+weighted avg     0.7696    0.7499    0.7560      2167
+
+--- REPORTE POR CLASE: CONFIGURACIÓN B (TRABSA + LÉXICO PERUANO) ---
+              precision    recall  f1-score   support
+
+    Negativo     0.8726    0.7404    0.8011       990
+     Neutral     0.4557    0.6956    0.5506       473
+    Positivo     0.7950    0.6832    0.7349       704
+
+    accuracy                         0.7120      2167
+   macro avg     0.7078    0.7064    0.6955      2167
+weighted avg     0.7564    0.7120    0.7249      2167
+
+                        Configuración  Accuracy  Precision (Macro)  \
+0        Config A (TRABSA sin léxico)    0.7499             0.7312   
+1  Config B (TRABSA + léxico peruano)    0.7120             0.7078   
+
+   Recall (Macro)  F1-Score (Macro)  F1-Score (Micro)  Tiempo Train (s)  \
+0          0.7288            0.7253            0.7499            313.41   
+1          0.7064            0.6955            0.7120            288.84   
+
+   Tiempo Test (s)  
+0             3.81  
+1             4.06  <Figure size 1200x480 with 4 Axes>

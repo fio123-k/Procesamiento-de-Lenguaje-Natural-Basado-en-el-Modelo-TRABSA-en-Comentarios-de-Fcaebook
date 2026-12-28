@@ -1,0 +1,9 @@
+﻿Eslabón,Definición operativa,Estado,Evidencia,Alcance
+E1,Problema y antecedentes,Íntegro,B1_matriz_antecedentes.csv filas 2–9 y B1_estado_del_arte.md línea 3,Vacío delimitado en las fuentes seleccionadas
+E2,Objetivos y medición,Parcial,B7_matriz_objetivo_hallazgo.csv filas 2–5 y B2_validez_confiabilidad.md línea 7,Falta validación independiente
+E3,Origen e integridad del corpus,Roto,B3_ficha_recoleccion.md líneas 1–3 y B3_hashes_crudos.txt línea 1,Se conservan PDF y Colab sin corpus completo
+E4,Transformación del corpus,Parcial,B5_preparar_analizar.py commit 8e65858 y B5_bitacora.csv línea 15,"Reproducibles los agregados, faltan textos"
+E5,Entrenamiento y predicciones,Parcial,B4_resultados_brutos.csv filas 2–3 y B4_metricas_reportadas.csv filas 2–7,Salidas R1 sin predicciones individuales completas
+E6,Estimación e incertidumbre,Íntegro,B5_resultados.csv filas 2–4 y B5_preparar_analizar.py commit 8e65858,Desde las frecuencias publicadas
+E7,Representación e interpretación,Íntegro,B6_trazabilidad.csv filas 2–3 y B6_generar_figuras.py commit 8e65858,Ambas figuras regeneradas
+E8,Conclusión y comunicación,Parcial,B7_matriz_objetivo_hallazgo.csv filas 2–5 y B8_declaracion_IA.md líneas 5–9,"Conclusión del piloto, revisión personal pendiente"

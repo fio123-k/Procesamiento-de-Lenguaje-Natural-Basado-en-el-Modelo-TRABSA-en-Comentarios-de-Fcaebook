@@ -1,0 +1,28 @@
+﻿Nombre,Descripción,Tipo,Unidad,Dominio,Faltante
+text,Comentario de origen,cadena,comentario,Texto libre,No documentado
+label,Clase de origen,entero,clase,"0 negativa, 1 neutral, 2 positiva",No documentado
+label_name,Nombre de clase de origen,cadena,clase,"negative, neutral, positive",No documentado
+universo,Base de recuento,categoría,conjunto,"corpus, prueba",No permitido
+grupo,Presencia de términos en el comentario,categoría,estrato,"Total, Con léxico, Sin léxico",No permitido
+categoria,Clase o estado de acierto,categoría,celda,"Negativa, Neutral, Positiva, ambos, solo_A, solo_B, ninguno",No permitido
+frecuencia,Tamaño de la celda,entero,comentarios,0 a tamaño del universo,No permitido
+origen,Ubicación en piloto.pdf,texto,referencia,Sección o tabla,No permitido
+alerta,Inconsistencia de recuentos,binario,indicador,"0 sin alerta, 1 revisar",No permitido
+ejecucion,Posición en tabla 11,entero,corrida,"1, 2, 3",NA
+modelo,Variante,categoría,configuración,"A sin marcas, B con marcas",NA
+accuracy,Proporción correcta,real,proporción,0 a 1,NA
+f1_macro,Media simple de F1 de las tres clases,real,proporción,0 a 1,NA
+fecha_original,Día del entrenamiento,fecha,día,AAAA-MM-DD,NA
+commit_original,Revisión del entrenamiento,cadena,identificador,hash Git,NA
+fuente,Referencia documental,texto,ubicación,Tabla del piloto,NA
+n,Pares evaluados,entero,comentarios,1 a 2167,No permitido
+solo_A,Solo acierta A,entero,comentarios,0 a n,No permitido
+solo_B,Solo acierta B,entero,comentarios,0 a n,No permitido
+accuracy_A,Exactitud base,real,proporción,0 a 1,No permitido
+accuracy_B,Exactitud con marcas,real,proporción,0 a 1,No permitido
+efecto_pp,Diferencia B menos A,real,puntos porcentuales,−100 a 100,No permitido
+inferior95_pp,Extremo inferior del intervalo normal,real,puntos porcentuales,Real,No permitido
+superior95_pp,Extremo superior del intervalo normal,real,puntos porcentuales,Real,No permitido
+chi2,Estadístico corregido de McNemar,real,adimensional,≥0,No permitido
+p,Probabilidad de cola bajo H0,real,proporción,0 a 1,No permitido
+odds_B_A,solo_B dividido por solo_A,real,razón,≥0 si denominador positivo,NA

@@ -1,0 +1,243 @@
+﻿termino,polaridad,tipo
+a todo dar,POS,frase
+a1,POS,palabra
+aceitada,NEG,palabra
+achorada,NEG,palabra
+achorado,NEG,palabra
+aguja,NEG,palabra
+aleluya,POS,palabra
+alucina,NEU,palabra
+apoyo total,POS,frase
+arriba peru,POS,frase
+arriba perú,POS,frase
+asado,NEU,palabra
+asalta,NEG,palabra
+asalto,NEG,palabra
+asqueroso,NEG,palabra
+asu mare,NEG,frase
+asumare,NEG,palabra
+bacan,POS,palabra
+bacanazo,POS,palabra
+bacán,POS,palabra
+bajar,NEU,palabra
+bamba,NEG,palabra
+bambas,NEG,palabra
+basura,NEG,palabra
+bien hecho,POS,frase
+bochinche,NEU,palabra
+bodega,NEU,palabra
+bravaza,POS,palabra
+bravazo,POS,palabra
+buenaza,POS,palabra
+buenazo,POS,palabra
+buenisimo,POS,palabra
+cagada,NEG,palabra
+caleta,NEU,palabra
+calidad,POS,palabra
+cancha,NEU,palabra
+capa,POS,palabra
+capo,POS,palabra
+caradura,NEG,palabra
+carajo,NEG,palabra
+causa,NEU,palabra
+causita,POS,palabra
+ceviche,NEU,palabra
+chamba,POS,palabra
+chambeador,POS,palabra
+chambeadora,POS,palabra
+chambear,POS,palabra
+chamullo,NEU,palabra
+chapa,NEU,palabra
+chapar,NEU,palabra
+chata,NEU,palabra
+chato,NEU,palabra
+chela,NEU,palabra
+chelas,NEU,palabra
+cheverazo,POS,palabra
+chevere,POS,palabra
+chibola,NEU,palabra
+chibolo,NEU,palabra
+chibolos,NEU,palabra
+chifa,NEU,palabra
+chihuan,NEG,palabra
+chihuán,NEG,palabra
+china,NEU,palabra
+chisme,NEU,palabra
+chismoso,NEU,palabra
+chorear,NEG,palabra
+choreo,NEG,palabra
+choro,NEG,palabra
+choros,NEG,palabra
+chupamedias,NEG,palabra
+churra,POS,palabra
+churro,POS,palabra
+chévere,POS,palabra
+circo,NEG,palabra
+coima,NEG,palabra
+coimero,NEG,palabra
+coimeros,NEG,palabra
+collera,POS,palabra
+combi,NEU,palabra
+conchan,NEG,palabra
+conchuda,NEG,palabra
+conchudo,NEG,palabra
+conchán,NEG,palabra
+corrupcion,NEG,palabra
+corrupción,NEG,palabra
+corrupto,NEG,palabra
+corruptos,NEG,palabra
+crack,POS,palabra
+criollada,NEG,palabra
+custer,NEU,palabra
+cutra,NEG,palabra
+cutrero,NEG,palabra
+de la ptm,POS,frase
+de lujo,POS,frase
+de ptm,POS,frase
+delincuencia,NEG,palabra
+estafa,NEG,palabra
+estafador,NEG,palabra
+estafadores,NEG,palabra
+excelente,POS,palabra
+exitos,POS,palabra
+extorsion,NEG,palabra
+extorsión,NEG,palabra
+felicitaciones,POS,palabra
+fercho,NEU,palabra
+feria,NEU,palabra
+firme,POS,palabra
+flaca,NEU,palabra
+flaco,NEU,palabra
+florera,NEG,palabra
+florero,NEG,palabra
+floro,NEG,palabra
+fregado,NEG,palabra
+genial,POS,palabra
+gil,NEG,palabra
+giles,NEG,palabra
+hasta el perno,NEG,frase
+hasta las caiguas,NEG,frase
+hasta las huevas,NEG,frase
+hasta las patas,NEG,frase
+hermoso,POS,palabra
+honesto,POS,palabra
+huevada,NEG,palabra
+humilde,POS,palabra
+impunidad,NEG,palabra
+incapaz,NEG,palabra
+incompetente,NEG,palabra
+inutil,NEG,palabra
+inútil,NEG,palabra
+jama,NEU,palabra
+jamear,NEU,palabra
+jato,NEU,palabra
+jodida,NEG,palabra
+jodido,NEG,palabra
+justo,POS,palabra
+lacra,NEG,palabra
+lacras,NEG,palabra
+latear,NEU,palabra
+lenteja,NEG,palabra
+lindo,POS,palabra
+liso,NEG,palabra
+lisura,NEG,palabra
+lonche,NEU,palabra
+lucas,NEU,palabra
+maestro,POS,palabra
+malaza,NEG,palabra
+malazo,NEG,palabra
+maleada,NEG,palabra
+maleado,NEG,palabra
+manya,NEU,palabra
+manyas,NEU,palabra
+maton,NEG,palabra
+matón,NEG,palabra
+merecido,POS,palabra
+mermelada,NEG,palabra
+mermelera,NEG,palabra
+mermelero,NEG,palabra
+mierda,NEG,palabra
+misia,NEG,palabra
+misio,NEG,palabra
+monse,NEG,palabra
+monses,NEG,palabra
+monstruo,POS,palabra
+mostro,POS,palabra
+mototaxi,NEU,palabra
+oe,NEU,palabra
+paja,POS,palabra
+palta,NEG,palabra
+paltaza,NEG,palabra
+palteado,NEU,palabra
+pata,NEU,palabra
+patas,NEU,palabra
+pataza,POS,palabra
+pava,NEG,palabra
+pavo,NEG,palabra
+payaso,NEG,palabra
+payasos,NEG,palabra
+pe,NEU,palabra
+pichanga,NEU,palabra
+piola,POS,palabra
+pirana,NEG,palabra
+piraña,NEG,palabra
+pirañas,NEG,palabra
+pisco,NEU,palabra
+piña,NEG,palabra
+polleria,NEU,palabra
+por las huevas,NEG,frase
+por las puras,NEG,frase
+por las webas,NEG,frase
+porqueria,NEG,palabra
+porquería,NEG,palabra
+provecho,POS,palabra
+pucha,NEG,palabra
+pues,NEU,palabra
+pulenta,POS,palabra
+pura finta,NEG,frase
+pura pinta,NEG,frase
+puro cuento,NEG,frase
+puro floro,NEG,frase
+que asco,NEG,frase
+que buena,POS,frase
+que palta,NEG,frase
+que roche,NEG,frase
+quedado,NEG,palabra
+qué asco,NEG,frase
+qué buena,POS,frase
+qué palta,NEG,frase
+qué roche,NEG,frase
+ratero,NEG,palabra
+rateros,NEG,palabra
+regia,POS,palabra
+regio,POS,palabra
+roche,NEG,palabra
+rochosa,NEG,palabra
+rochoso,NEG,palabra
+salada,NEG,palabra
+salado,NEG,palabra
+sanazo,NEG,palabra
+sano,NEG,palabra
+sencillo,POS,palabra
+sicario,NEG,palabra
+sicarios,NEG,palabra
+sinverguenza,NEG,palabra
+sinvergüenza,NEG,palabra
+sobon,NEG,palabra
+sobón,NEG,palabra
+tigre,POS,palabra
+tono,NEU,palabra
+top,POS,palabra
+trafa,NEG,palabra
+trafero,NEG,palabra
+trome,POS,palabra
+vamos peru,POS,frase
+vamos perú,POS,frase
+verguenza,NEG,palabra
+vergüenza,NEG,palabra
+vivo,NEG,palabra
+webada,NEG,palabra
+ya pe,NEU,frase
+yara,NEG,palabra
+yunta,POS,palabra
+éxitos,POS,palabra
